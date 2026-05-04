@@ -1,0 +1,158 @@
+# 🎨 Guia de Sprites - Pokemon Adventure So_long
+
+Este guia te ajudará a criar ou encontrar os sprites necessários para o tema Pokémon do seu projeto so_long.
+
+## 📋 Sprites Necessários
+
+Todos os sprites devem ter **64x64 pixels** e estar no formato **.xpm**
+
+### 1. pikachu.xpm
+- **Função**: Personagem principal (jogador)
+- **Descrição**: Sprite do Pikachu visto de cima
+- **Cores sugeridas**: Amarelo (#FFFF00), preto para contornos, vermelho para bochechas
+
+### 2. pokeball.xpm
+- **Função**: Coletáveis
+- **Descrição**: Pokébola clássica
+- **Cores sugeridas**: Vermelho (#FF0000), branco (#FFFFFF), preto para contornos
+
+### 3. grass.xpm
+- **Função**: Chão/Fundo
+- **Descrição**: Textura de grama
+- **Cores sugeridas**: Verde claro (#90EE90), verde escuro (#228B22)
+
+### 4. tree.xpm
+- **Função**: Paredes (obstáculos)
+- **Descrição**: Árvore ou arbusto
+- **Cores sugeridas**: Verde escuro (#006400), marrom (#8B4513)
+
+### 5. pokecenter.xpm
+- **Função**: Saída
+- **Descrição**: Entrada do Centro Pokémon
+- **Cores sugeridas**: Branco (#FFFFFF), vermelho (#FF0000), azul (#0000FF)
+
+## 🛠️ Como Criar os Sprites
+
+### Opção 1: Pixel Art Manual
+1. Use um editor de pixel art como GIMP, Aseprite, ou Piskel
+2. Crie uma nova imagem 64x64 pixels
+3. Desenhe seu sprite pixel por pixel
+4. Exporte como .xpm
+
+### Opção 2: Converter Imagens Existentes
+1. Encontre sprites de Pokémon online (respeitando direitos autorais para uso educacional)
+2. Redimensione para 64x64 pixels
+3. Use o GIMP ou ImageMagick para converter para .xpm:
+   ```bash
+   convert sprite.png sprite.xpm
+   ```
+
+### Opção 3: Sprites Simples em Texto
+Você pode criar sprites básicos editando arquivos .xpm diretamente:
+
+```xpm
+/* XPM */
+static char *pikachu[] = {
+"64 64 3 1",
+" 	c None",
+".	c #FFFF00",
+"X	c #000000",
+"                                                                ",
+"                          ......                                ",
+"                        ..........                              ",
+"                       ............                             ",
+"                      ..............                            ",
+/* Continue o padrão... */
+};
+```
+
+## 📁 Estrutura de Diretórios
+
+```
+seu_projeto/
+├── sprites/
+│   ├── pikachu.xpm
+│   ├── pokeball.xpm
+│   ├── grass.xpm
+│   ├── tree.xpm
+│   └── pokecenter.xpm
+├── maps/
+│   ├── level1.ber
+│   ├── level2.ber
+│   └── pokemon_adventure.ber
+├── so_long.c
+├── movement.c
+├── render.c
+├── map_parser.c
+├── utils.c
+├── so_long.h
+└── Makefile
+```
+
+## 🎮 Testando os Sprites
+
+1. Compile o projeto: `make`
+2. Execute: `./so_long maps/level1.ber`
+3. Verifique se todos os sprites aparecem corretamente
+
+## 🎨 Dicas de Design
+
+### Para o Pikachu:
+- Use uma vista de cima (top-down)
+- Mantenha as proporções reconhecíveis
+- Adicione detalhes como orelhas e cauda
+
+### Para as Pokébolas:
+- Círculo vermelho na parte superior
+- Círculo branco na parte inferior
+- Linha preta no meio
+- Ponto central para o botão
+
+### Para a Grama:
+- Textura repetitiva
+- Tons de verde variados
+- Pequenos detalhes como flores ou folhas
+
+### Para as Árvores:
+- Formato que claramente indica "obstáculo"
+- Cores mais escuras que a grama
+- Copa da árvore bem definida
+
+### Para o Centro Pokémon:
+- Símbolo reconhecível (cruz vermelha)
+- Entrada bem definida
+- Cores contrastantes
+
+## 🔧 Comandos Úteis
+
+### Criar estrutura inicial:
+```bash
+make setup
+```
+
+### Verificar sprites:
+```bash
+file sprites/*.xpm
+```
+
+### Compilar e testar:
+```bash
+make
+./so_long maps/pokemon_adventure.ber
+```
+
+## 🎯 Objetivos do Jogo
+
+- **Missão**: Pikachu deve coletar todas as Pokébolas
+- **Controles**: WASD ou setas direcionais
+- **Vitória**: Coletar todas as Pokébolas e chegar ao Centro Pokémon
+- **Contador**: Movimentos são exibidos no terminal
+
+## 🚀 Próximos Passos
+
+1. Crie todos os sprites listados acima
+2. Teste com mapas simples primeiro
+3. Ajuste cores e detalhes conforme necessário
+4. Crie mapas mais complexos e interessantes
+
+Boa sorte com seu Pokemon Adventure! ⚡🎮

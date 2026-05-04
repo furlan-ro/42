@@ -1,0 +1,63 @@
+/* Exemplo simples de sprite Pikachu 8x8 (você deve expandir para 64x64) */
+
+/* XPM */
+static char *pikachu_simple[] = {
+"8 8 4 1",
+" 	c None",
+".	c #FFFF00",
+"X	c #000000",
+"o	c #FF0000",
+"        ",
+" X .. X ",
+" ...... ",
+" .X..X. ",
+" ...... ",
+" .o..o. ",
+" ...... ",
+"        "
+};
+
+/* Exemplo simples de Pokébola 8x8 */
+static char *pokeball_simple[] = {
+"8 8 3 1",
+" 	c None",
+".	c #FF0000",
+"o	c #FFFFFF",
+"        ",
+" ...... ",
+" ...... ",
+" XXXXXX ",
+" oooooo ",
+" oooooo ",
+" oooooo ",
+"        "
+};
+
+/* Exemplo simples de grama 8x8 */
+static char *grass_simple[] = {
+"8 8 2 1",
+".	c #90EE90",
+"o	c #228B22",
+"..o..o..",
+".o.oo.o.",
+"o.o..o.o",
+".oo..oo.",
+"o..oo..o",
+".o.oo.o.",
+"..o..o..",
+".o.oo.o."
+};
+
+/* 
+INSTRUÇÕES PARA EXPANDIR PARA 64x64:
+
+1. Copie um dos exemplos acima
+2. Mude "8 8" para "64 64" na segunda linha
+3. Expanda o padrão repetindo e adicionando detalhes
+4. Salve como arquivo .xpm individual
+
+Exemplo de comando para criar o arquivo:
+echo 'conteúdo_do_sprite' > sprites/pikachu.xpm
+
+Ou use um editor de texto para criar cada arquivo separadamente.
+*/
